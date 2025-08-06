@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Hideout Tracker Personalizado</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Hideout Tracker</h1>
+        
+        <!-- Sección de materiales totales -->
+        <div class="materials-section">
+            <h2>Materiales Necesarios</h2>
+            <ul id="total-materials"></ul>
+        </div>
+        
+        <!-- Sección de módulos -->
+        <div class="modules-section">
+            <h2>Módulos</h2>
+            <div class="module" id="generator">
+                <h3>Generator</h3>
+                <div class="levels">
+                    <button class="level-btn" data-level="1" data-materials='{"Wires": 5, "Electric motor": 4}'>Nivel 1</button>
+                    <button class="level-btn" data-level="2" data-materials='{"Wires": 10, "Electric motor": 8, "Power cord": 3}'>Nivel 2</button>
+                </div>
+            </div>
+            <!-- Más módulos aquí -->
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
